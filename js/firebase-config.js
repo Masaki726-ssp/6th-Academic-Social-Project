@@ -17,12 +17,12 @@
 
   // ใส่ค่า Firebase Config ของคุณที่นี่ (หากเว้นว่าง ระบบจะทำงานด้วย LocalStorage และให้กรอกผ่านหน้าเว็บได้)
   const DEFAULT_FIREBASE_CONFIG = {
-    apiKey: '',
-    authDomain: '',
-    projectId: '',
-    storageBucket: '',
-    messagingSenderId: '',
-    appId: ''
+  apiKey: "AIzaSyB5AI5tLVipUMTXaOwseafIkLWw5LpUByU",
+  authDomain: "th-academic-social-project.firebaseapp.com",
+  projectId: "th-academic-social-project",
+  storageBucket: "th-academic-social-project.firebasestorage.app",
+  messagingSenderId: "379953962448",
+  appId: "1:379953962448:web:1ba1e85053fdb89426edd5",
   };
 
   let db = null;
